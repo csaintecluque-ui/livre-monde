@@ -1,6 +1,6 @@
 // Service worker : cache d'abord, versionné. Une nouvelle version attend que le joueur
 // choisisse « Mettre à jour » ; elle ne recharge jamais la page en cours de lecture.
-const VERSION = "1.0.0-rc.1-9b59817b";
+const VERSION = "1.0.0-9b59817b";
 const COQUILLE = ["./","index.html","manifest.webmanifest","data/systeme.json","icones/apple-touch-180.png","icones/carre.svg","icones/icone-192.png","icones/icone-512.png","icones/icone-masque-512.png","icones/masque.svg","moteur/alea.js","moteur/conditions.js","moteur/confrontations.js","moteur/effets.js","moteur/etat.js","moteur/partie.js","moteur/sauvegarde.js","moteur/temps.js","moteur/tests.js","moteur/texte.js","polices/atkinson-400.woff2","polices/atkinson-400i.woff2","polices/atkinson-700.woff2","polices/cormorant-600.woff2","polices/cormorant-600i.woff2","polices/literata-400.woff2","polices/literata-400i.woff2","polices/literata-700.woff2","styles/livre.css","ui/ambiance.js","ui/app.js","ui/dom.js","ui/marque.js","ui/panneaux.js","ui/vignettes.js"];
 const CHAPITRES = ["data/communion.json","data/epilogue.json","data/essai.json","data/ferros.json","data/final.json","data/glacialis.json","data/interlude2.json","data/interludes.json","data/marisol.json","data/prologue.json","data/verdantis.json","data/zephyria.json"];
 const CACHE = `alm-${VERSION}`;
